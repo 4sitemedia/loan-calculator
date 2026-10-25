@@ -1,6 +1,6 @@
 import js from '@eslint/js';
 import globals from 'globals';
-import importPlugin from 'eslint-plugin-import';
+import importPlugin from 'eslint-plugin-import-x';
 import react from 'eslint-plugin-react';
 import reactHooks from 'eslint-plugin-react-hooks';
 import reactRefresh from 'eslint-plugin-react-refresh';
@@ -33,7 +33,7 @@ export default tseslint.config(
       ...react.configs.recommended.rules,
       ...react.configs['jsx-runtime'].rules,
       ...reactHooks.configs.recommended.rules,
-      'import/order': ['error', { alphabetize: { order: 'asc' } }],
+      'import-x/order': ['error', { alphabetize: { order: 'asc' } }],
       'react-refresh/only-export-components': [
         'warn',
         { allowConstantExport: true },
@@ -47,7 +47,7 @@ export default tseslint.config(
       'sort-keys': 'error',
     },
     settings: {
-      'import/resolver': {
+      'import-x/resolver': {
         typescript: true,
         node: true,
       },
