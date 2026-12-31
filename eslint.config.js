@@ -33,6 +33,7 @@ export default tseslint.config(
       ...react.configs.recommended.rules,
       ...react.configs['jsx-runtime'].rules,
       ...reactHooks.configs.recommended.rules,
+      '@typescript-eslint/no-unnecessary-type-annotations': 'off',
       'import-x/order': ['error', { alphabetize: { order: 'asc' } }],
       'react-refresh/only-export-components': [
         'warn',
